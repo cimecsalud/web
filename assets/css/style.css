@@ -193,6 +193,33 @@ nav {
   color: #FFFFFF;
 }
 
+/* Franja superior con accesos para profesionales (no es sticky: desaparece al hacer scroll) */
+.topbar {
+  background: var(--primary);
+  padding: 6px 0;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-topbar {
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 3px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.btn-topbar:hover {
+  background: var(--white);
+  color: var(--primary);
+}
+
 /* ===== HERO SECTION ===== */
 .hero {
   /* Background image is set in layouts/index.html with responsive WebP variants */

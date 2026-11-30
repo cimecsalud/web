@@ -21,6 +21,8 @@ canonifyURLs = true
   og_image = "/images/Cimec-Salud-clinica-privada_01.webp"
   portal_login_url = "https://nshpaciente.portalns.es:9201/cimec"
   portal_register_url = "https://nshpaciente.portalns.es:9201/registrar/cimec"
+  # Portal para médicos prescriptores: consulta de pruebas diagnósticas (PACS)
+  prescriber_portal_url = "https://cimecsalud.actualpacs.com/patientportal/"
   # Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Empty = no analytics.
   ga4_id = "G-GV2T37NT3Y"
 
