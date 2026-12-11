@@ -106,6 +106,48 @@ header .container {
   max-width: 1360px;
 }
 
+/* Felicitación de temporada (hugo.toml: season_greeting) */
+.season-greeting {
+  background: var(--primary-deep);
+  color: var(--white);
+  border-bottom: 1px solid rgba(79, 195, 236, 0.35);
+}
+
+.season-greeting .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.season-greeting p {
+  margin: 0;
+  font-family: 'Lexend', 'DM Sans', system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.season-greeting-brand {
+  font-weight: 500;
+}
+
+.season-greeting-star {
+  flex: none;
+  width: 11px;
+  height: 11px;
+  fill: var(--primary-light);
+}
+
+@media (max-width: 600px) {
+  .season-greeting p { font-size: 0.8rem; }
+  .season-greeting .container { gap: 0.6rem; }
+}
+
 .logo img {
   height: 44px;
   width: auto;

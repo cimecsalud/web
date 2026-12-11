@@ -1,3 +1,13 @@
+{{ with .Site.Params.season_greeting }}{{ $until := time.AsTime $.Site.Params.season_greeting_until }}{{ if now.Before ($until.AddDate 0 0 1) }}
+<div class="season-greeting" id="season-greeting" role="note">
+    <div class="container">
+        <svg class="season-greeting-star" width="11" height="11" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c.4 4.2 3.8 7.6 8 8-4.2.4-7.6 3.8-8 8-.4-4.2-3.8-7.6-8-8 4.2-.4 7.6-3.8 8-8z"/></svg>
+        <p><span class="season-greeting-brand">CIMEC Salud</span> les desea {{ lower (substr . 0 1) }}{{ substr . 1 }}</p>
+        <svg class="season-greeting-star" width="11" height="11" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c.4 4.2 3.8 7.6 8 8-4.2.4-7.6 3.8-8 8-.4-4.2-3.8-7.6-8-8 4.2-.4 7.6-3.8 8-8z"/></svg>
+    </div>
+</div>
+<script>if(new Date()>=new Date("{{ $until.Format "2006-01-02" }}T23:59:59")){document.getElementById("season-greeting").remove()}</script>
+{{ end }}{{ end }}
 <header>
     <div class="container">
         <nav aria-label="Main navigation">

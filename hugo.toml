@@ -25,6 +25,10 @@ canonifyURLs = true
   prescriber_portal_url = "https://cimecsalud.actualpacs.com/patientportal/"
   # Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Empty = no analytics.
   ga4_id = "G-GV2T37NT3Y"
+  # Felicitación navideña sobre la cabecera. Se oculta sola tras esta fecha
+  # (en el build y en el navegador). Vacío = sin felicitación.
+  season_greeting = "Felices fiestas y un próspero año 2027"
+  season_greeting_until = "2027-01-07"
 
 # Expose static images to Hugo Pipes so templates can generate WebP variants
 # (see layouts/partials/responsive-image.html). Files are still served as-is.
