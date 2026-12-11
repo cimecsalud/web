@@ -118,14 +118,14 @@ header .container {
   align-items: center;
   justify-content: center;
   gap: 0.85rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.6rem;
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
 }
 
 .season-greeting p {
   margin: 0;
   font-family: 'Lexend', 'DM Sans', system-ui, sans-serif;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
   font-weight: 300;
   letter-spacing: 0.02em;
   text-align: center;
@@ -138,14 +138,14 @@ header .container {
 
 .season-greeting-star {
   flex: none;
-  width: 11px;
-  height: 11px;
+  width: 14px;
+  height: 14px;
   fill: var(--primary-light);
 }
 
 @media (max-width: 600px) {
-  .season-greeting p { font-size: 0.8rem; }
-  .season-greeting .container { gap: 0.6rem; }
+  .season-greeting p { font-size: 0.95rem; }
+  .season-greeting .container { gap: 0.6rem; padding-top: 0.65rem; padding-bottom: 0.65rem; }
 }
 
 .logo img {
